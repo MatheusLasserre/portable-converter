@@ -114,6 +114,7 @@ std::vector<std::vector<std::string>> readFile(std::ifstream &file)
 
     return fileContent;
 };
+
 void displayLine(std::vector<std::string> const line, std::vector<std::string> const header)
 {   
     std::cout << "{";
